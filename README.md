@@ -27,6 +27,9 @@
 | [speed-vpn-bot](https://github.com/xsuperfirex/speed-vpn-bot) | Telegram-бот для управления VPN-подписками: Python, aiogram 3 |
 | [komp-teh-pomoshch](https://github.com/xsuperfirex/komp-teh-pomoshch) | Сайт компьютерной мастерской: ремонт ПК и ноутбуков |
 | [potolux-site](https://github.com/xsuperfirex/potolux-site) | Сайт студии дизайна потолков и ремонта |
+| [3dprint-store](https://github.com/xsuperfirex/3dprint-store) | Магазин 3D-печати на Flask + SQLite: каталог, заявки, 3D-просмотр, админка, Telegram-уведомления |
+| [ip-swap](https://github.com/xsuperfirex/ip-swap) | CLI для автоматической смены внешнего IP Linux-узла: netplan, iptables, конфиги сервисов, проверка |
+| [proxy-monitoring](https://github.com/xsuperfirex/proxy-monitoring) | Мониторинг прокси/VPN-узла: Prometheus, Grafana, blackbox, cAdvisor и экспортеры Xray-UI, Marzban, MTProto |
 
 ## 🧪 Учебные и тестовые задания
 
