@@ -8,6 +8,17 @@
 
 `Linux` · `Docker` · `Docker Compose` · `Nginx` · `MySQL` · `Prometheus` · `Grafana` · `Zabbix` · `Bash` · `Python` · `Git` · `Ansible`
 
+## 🧭 Опыт и что умею
+
+- **Linux-серверы:** администрирование Ubuntu/Debian, systemd, пользователи и права доступа, диагностика по логам и метрикам.
+- **Docker:** развёртывание и обновление сервисов в Docker Compose, пересборка контейнеров, проверка после изменений и откат при необходимости.
+- **Nginx и веб:** reverse proxy, HTTPS/Let's Encrypt, публикация сервисов на 443, статические сайты и PHP-приложения.
+- **Мониторинг:** Prometheus, Grafana, Zabbix, blackbox-exporter; healthcheck-скрипты на Bash с проверкой целей и оповещениями.
+- **Резервное копирование:** дампы MySQL и архивные копии файлов по расписанию, контроль свежести бэкапов, проверка восстановления данных.
+- **Сети и VPN:** WireGuard/AmneziaWG, OpenVPN, OpenConnect, Shadowsocks, VLESS/REALITY, MTProto, Marzban и XrayUI; диагностика через tcpdump, логи, DNS и маршрутизацию.
+- **Безопасность:** SSH-ключи, fail2ban, iptables, хранение секретов с правами 600, минимально необходимые права сервисов.
+- **Автоматизация:** Bash и Python, cron, systemd-юниты, скрипты резервного копирования, проверок и выкладки.
+
 ## 📌 Проекты
 
 | Репозиторий | Что это |
